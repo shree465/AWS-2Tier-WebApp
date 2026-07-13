@@ -24,12 +24,6 @@ The EC2 instance is deployed in the Public Subnet behind an Application Load Bal
 
 ![AWS 2-Tier Architecture](architecture.png)
 
-Example:
-
-![Architecture](architecture.png)
-
----
-
 # AWS Services Used
 
 - Amazon VPC
